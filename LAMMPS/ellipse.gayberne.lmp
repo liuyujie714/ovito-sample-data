@@ -56,4 +56,10 @@ dump_modify  1 colname c_q[1] quatw colname c_q[2] quati colname c_q[3] quatj co
 dump_modify  1 colname c_diameter[1] shapex colname c_diameter[2] shapey colname c_diameter[3] shapez
 dump_modify  1 thresh type == 2
 
+dump         2 all yaml 100 ellipse.gayberne.yaml id type x y z c_diameter[1] c_diameter[2] c_diameter[3] c_q[1] c_q[2] c_q[3] c_q[4]
+dump_modify  2 time yes units yes thermo yes
+dump_modify  2 colname c_q[1] quatw colname c_q[2] quati colname c_q[3] quatj colname c_q[4] quatk
+dump_modify  2 colname c_diameter[1] shapex colname c_diameter[2] shapey colname c_diameter[3] shapez
+dump_modify  2 thresh type == 2
+
 run	     1000
