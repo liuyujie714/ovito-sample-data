@@ -35,6 +35,20 @@ def refresh_file(file_suffix):
                 f.write(line)
 
 
+def convert_line_endings(fname):
+    windows_line_ending = b"\r\n"
+    unix_line_ending = b"\n"
+    with open(fname, "rb") as f:
+        current_file = f.read()
+
+    if windows_line_ending not in current_file:
+        return
+
+    updated_file = current_file.replace(windows_line_ending, unix_line_ending)
+    with open(fname, "wb") as f:
+        f.write(updated_file)
+
+
 def main():
     files = []
     for dirpath, dirnames, filenames in Path.cwd().walk():
@@ -45,6 +59,9 @@ def main():
                 continue
             if not is_text(Path(dirpath, fname)):
                 continue
+            if Path(fname) == Path("animation.windows_encoding.dump"):
+                continue
+            convert_line_endings(Path(dirpath, fname))
             files.append(Path(dirpath, fname).relative_to(Path.cwd()))
     files.sort()
     refresh_file(files)

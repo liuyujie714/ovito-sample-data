@@ -194,7 +194,6 @@ InteractiveMD/def.micelle text eol=lf
 InteractiveMD/in.micelle text eol=lf
 InteractiveMD/in.peptide text eol=lf
 LAMMPS/animation.corrupted.dump text eol=lf
-LAMMPS/animation.windows_encoding.dump text eol=lf
 LAMMPS/animation1.dump text eol=lf
 LAMMPS/animation1_full.dump text eol=lf
 LAMMPS/animation1_partial.dump text eol=lf
