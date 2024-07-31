@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<VTKFile type="vtkMultiBlockDataSet" version="1.0" byte_order="LittleEndian" header_type="UInt64">
+  <vtkMultiBlockDataSet>
+    <DataSet index="0" name="Aspherix (Version 6.4.0)"/>
+    <Block index="1" name="Meshes">
+      <Piece index="0" name="chute">
+        <DataSet index="0" file="dump_particle_1000/dump_particle_1000_1_0.vtp"/>
+        <DataSet index="1" file="dump_particle_1000/dump_particle_1000_2_1.vtp"/>
+      </Piece>
+    </Block>
+    <Piece index="3" name="Particles">
+      <DataSet index="0"/>
+      <DataSet index="1" file="dump_particle_1000/dump_particle_1000_4_1.vtp"/>
+    </Piece>
+    <DataSet index="4" name="Domain" file="dump_particle_1000/dump_particle_1000_5_0.vtu"/>
+    <Block index="5" name="Convex shapes">
+      <DataSet index="0" name="shape_0" file="dump_particle_1000/dump_particle_1000_6_0.vtp"/>
+      <DataSet index="1" name="shape_1" file="dump_particle_1000/dump_particle_1000_7_0.vtp"/>
+      <DataSet index="2" name="shape_2" file="dump_particle_1000/dump_particle_1000_8_0.vtp"/>
+      <DataSet index="3" name="shape_3" file="dump_particle_1000/dump_particle_1000_9_0.vtp"/>
+      <DataSet index="4" name="shape_4" file="dump_particle_1000/dump_particle_1000_10_0.vtp"/>
+      <DataSet index="5" name="shape_5" file="dump_particle_1000/dump_particle_1000_11_0.vtp"/>
+      <DataSet index="6" name="shape_6" file="dump_particle_1000/dump_particle_1000_12_0.vtp"/>
+    </Block>
+    <Piece index="6" name="Bodies">
+      <DataSet index="0"/>
+      <DataSet index="1" file="dump_particle_1000/dump_particle_1000_14_1.vtp"/>
+    </Piece>
+  </vtkMultiBlockDataSet>
+</VTKFile>
