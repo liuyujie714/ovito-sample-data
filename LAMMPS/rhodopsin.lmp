@@ -1,0 +1,95 @@
+# Rhodopsin model
+
+units           real
+neigh_modify    delay 5 every 1
+
+atom_style      full
+bond_style      harmonic
+angle_style     charmm
+dihedral_style  charmm
+improper_style  harmonic
+pair_style      lj/charmm/coul/long 8.0 10.0
+pair_modify     mix arithmetic
+kspace_style    pppm 1e-4
+
+read_data       rhodopsin.data.gz
+
+fix             1 all shake 0.0001 5 0 m 1.0 a 232
+fix             2 all npt temp 300.0 300.0 100.0 z 0.0 0.0 1000.0 mtk no pchain 0 tchain 1
+
+special_bonds   charmm
+
+thermo          50
+thermo_style    multi
+timestep        2.0
+
+# Dump atomic positions
+dump            atom_dump all atom/gz 100 rhodopsin.dump.gz
+
+# Dump bond types and bond lengths
+compute         bond all property/local batom1 batom2 btype
+compute         dist all bond/local dist
+dump            bond_dump all local/gz 100 rhodopsin.bond.dump.gz &
+					c_bond[1] c_bond[2] c_bond[3] &
+					c_dist
+dump_modify		bond_dump &
+					label BONDS &
+					colname 1 batom1 &
+					colname 2 batom2 &
+					colname 3 btype &
+					colname 4 dist
+
+# Dump angles
+compute         angle all property/local aatom1 aatom2 aatom3 atype
+compute         theta all angle/local theta
+dump            angle_dump all local/gz 100 rhodopsin.angle.dump.gz &
+					c_angle[1] c_angle[2] c_angle[3] c_angle[4] &
+					c_theta
+dump_modify		angle_dump &
+					label ANGLES &
+					colname 1 aatom1 &
+					colname 2 aatom2 &
+					colname 3 aatom3 &
+					colname 4 atype &
+					colname 5 theta
+
+# Dump dihedral types and dihedral angles
+compute         dihedral all property/local datom1 datom2 datom3 datom4 dtype
+compute         phi all dihedral/local phi
+dump            dihedral_dump all local/gz 100 rhodopsin.dihedral.dump.gz &
+					c_dihedral[1] c_dihedral[2] c_dihedral[3] c_dihedral[4] c_dihedral[5] &
+					c_phi
+dump_modify		dihedral_dump &
+					label DIHEDRALS &
+					colname 1 datom1 &
+					colname 2 datom2 &
+					colname 3 datom3 &
+					colname 4 datom4 &
+					colname 5 dtype &
+					colname 6 phi
+
+# Dump improper types and improper angles
+compute         improper all property/local iatom1 iatom2 iatom3 iatom4 itype
+compute         chi all improper/local chi
+dump            improper_dump all local/gz 100 rhodopsin.improper.dump.gz &
+					c_improper[1] c_improper[2] c_improper[3] c_improper[4] c_improper[5] &
+					c_chi
+dump_modify		improper_dump &
+					label IMPROPERS &
+					colname 1 iatom1 &
+					colname 2 iatom2 &
+					colname 3 iatom3 &
+					colname 4 iatom4 &
+					colname 5 itype &
+					colname 6 chi
+
+# Dump neighbor lists as tabular data
+group			1 type 1
+compute         neighbor 1 property/local patom1 patom2
+dump            neighbor_dump all local/gz 100 rhodopsin.neighbor.dump.gz c_neighbor[1] c_neighbor[2]
+dump_modify		neighbor_dump &
+					label NEIGHBORS &
+					colname 1 patom1 &
+					colname 2 patom2
+
+run 			100
