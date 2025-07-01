@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<VTKFile type="vtkMultiBlockDataSet" version="1.0" byte_order="LittleEndian" header_type="UInt64">
+  <vtkMultiBlockDataSet>
+    <DataSet index="0" name="Aspherix (Version 6.6.0)"/>
+    <DataSet index="3" name="Particles" file="dump_particle_500/dump_particle_500_1_0.vtp"/>
+    <DataSet index="4" name="Domain" file="dump_particle_500/dump_particle_500_2_0.vtu"/>
+  </vtkMultiBlockDataSet>
+</VTKFile>

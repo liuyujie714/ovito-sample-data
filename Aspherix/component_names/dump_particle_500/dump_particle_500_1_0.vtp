@@ -1,0 +1,84 @@
+<?xml version="1.0"?>
+<VTKFile type="PolyData" version="1.0" byte_order="LittleEndian" header_type="UInt64">
+  <PolyData>
+    <Piece NumberOfPoints="2" NumberOfVerts="2" NumberOfLines="0" NumberOfStrips="0" NumberOfPolys="0">
+      <PointData>
+        <DataArray type="Int32" Name="id" format="binary" RangeMin="1" RangeMax="2">
+          CAAAAAAAAAABAAAAAgAAAA==
+        </DataArray>
+        <DataArray type="Float64" Name="v" NumberOfComponents="3" ComponentName0="x" ComponentName1="y" ComponentName2="z" format="binary" RangeMin="0.8" RangeMax="1">
+          MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8AAAAAAAAAAAAAAAAAAAAAmpmZmZmZ6b8=
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0.8
+            </Value>
+            <Value index="1">
+              1
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="radius" format="binary" RangeMin="0.01" RangeMax="0.01">
+          EAAAAAAAAAB7FK5H4XqEP3sUrkfheoQ/
+        </DataArray>
+        <DataArray type="Float64" Name="resTime" NumberOfComponents="3" ComponentName0="domain" ComponentName1="region_1" ComponentName2="region_2" format="binary" RangeMin="0.050000000000000405" RangeMax="0.050000099999900405">
+          MAAAAAAAAADUmZmZmZmpPwAAAAAAAAAALUMc6+I2Gj/UmZmZmZmpPwAAAAAAAAAAAAAAAAAAAAA=
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0.05
+            </Value>
+            <Value index="1">
+              0.0500001
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float32" Name="Points" NumberOfComponents="3" format="binary" RangeMin="0.20832666950336812" RangeMax="0.22405355868595062">
+          GAAAAAAAAACPwvU8zcxMPc3MTD6PwnU9zcxMPT0KVz4=
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0.2083266695
+            </Value>
+            <Value index="1">
+              0.22405355869
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </Points>
+      <Verts>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="0" RangeMax="1">
+          EAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="1" RangeMax="2">
+          EAAAAAAAAAABAAAAAAAAAAIAAAAAAAAA
+        </DataArray>
+      </Verts>
+      <Lines>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="1e+299" RangeMax="-1e+299">
+          AAAAAAAAAAA=
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="1e+299" RangeMax="-1e+299">
+          AAAAAAAAAAA=
+        </DataArray>
+      </Lines>
+      <Strips>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="1e+299" RangeMax="-1e+299">
+          AAAAAAAAAAA=
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="1e+299" RangeMax="-1e+299">
+          AAAAAAAAAAA=
+        </DataArray>
+      </Strips>
+      <Polys>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="1e+299" RangeMax="-1e+299">
+          AAAAAAAAAAA=
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="1e+299" RangeMax="-1e+299">
+          AAAAAAAAAAA=
+        </DataArray>
+      </Polys>
+    </Piece>
+  </PolyData>
+</VTKFile>
