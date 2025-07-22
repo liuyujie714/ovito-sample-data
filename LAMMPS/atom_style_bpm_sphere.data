@@ -1,0 +1,23 @@
+# LAMMPS data file
+2 atoms
+1 atom types
+1 bonds
+1 bond types
+
+-1.5 2 xlo xhi
+-1.5 2 ylo yhi
+-1.5 2 zlo zhi
+
+Atoms # bpm/sphere
+
+1 0 1 1 1 0 0 0 0 0 0
+2 0 1 1 1 0.4183108659889671 -0.4369953299751148 0.7962732577297201 0 0 0
+
+Velocities
+
+2 7.0 8.0 9.0 10.0 11.0 12.0
+1 1.0 2.0 3.0 4.0 5.0 6.0
+
+Bonds
+
+1 1 1 2
