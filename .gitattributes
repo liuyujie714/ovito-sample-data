@@ -1,0 +1,67 @@
+# Set the default behavior, in case people don't have core.autocrlf set.
+* text=auto
+
+### TEXT: ###
+*.vtp text
+* text
+*.vts text
+*.vtu text
+*.dump text
+*.reaxc text
+*.POSCAR text
+*.pvd text
+*.vtr text
+*.SiO2big5 text
+*.000 text
+*.dms text
+*.top text
+*.cif text
+*.traj text
+*.vasp text
+*.castep text
+*.obj text
+*.cfg text
+*.vtk text
+*.parm7 text
+*.qe text
+*.imd text
+*.micelle text
+*.py text
+*.md text
+*.ca text
+*.local text
+*.pdb text
+*.vti text
+*.next_step text
+*.xml text
+*.gro text
+*.conf text
+*.xsf text
+*.stl text
+*.poscar text
+*.peptide text
+*.txt text
+*.xyz text
+*.geom text
+*.testcase text
+*.in text
+*.vtm text
+*.cell text
+*.axsf text
+*.lmp text
+*.yaml text
+*.data text
+
+### Binary: ###
+*.gz binary
+*.trr binary
+*.xtc binary
+*.parcas binary
+*.ovito binary
+*.gsd binary
+*.dcd binary
+*.zst binary
+*.stl binary
+*.nc binary
+*.bin binary
+*.db binary
