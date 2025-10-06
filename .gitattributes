@@ -16,7 +16,6 @@
 *.dms text
 *.top text
 *.cif text
-*.traj text
 *.vasp text
 *.castep text
 *.obj text
@@ -65,3 +64,4 @@
 *.nc binary
 *.bin binary
 *.db binary
+*.traj text
