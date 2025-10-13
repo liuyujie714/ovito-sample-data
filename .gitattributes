@@ -64,4 +64,4 @@
 *.nc binary
 *.bin binary
 *.db binary
-*.traj text
+*.traj binary
