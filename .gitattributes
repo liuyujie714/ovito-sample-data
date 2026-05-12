@@ -5,8 +5,9 @@
 *.vtp text
 *.vts text
 *.vtu text
-*.dump text
+*.dump text eol=lf
 *.reaxc text
+*.reaxff text eol=lf
 *.POSCAR text
 *.pvd text
 *.vtr text
